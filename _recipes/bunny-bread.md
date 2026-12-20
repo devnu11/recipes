@@ -9,6 +9,14 @@ images:
   - /images/originals/bunny-bread-4.jpg
 ---
 
+## Summary
+
+You can use this shaping method with the bread of your choice, but it can't be too wet—it needs to hold its shape. And you don't want something that will have a massive amount of oven spring (I. E. high moisture doughs won't work well). A slow, steady rise is preferable. And you need to make sure the gluten is well developed. You want a dough that will stretch and not tear.
+
+- Yield: Makes 1 bunny
+- Active time: 40 minutes
+- Total time: 3 hours
+
 ## Ingredients
 
 - 1 1/4 cups water
@@ -55,9 +63,7 @@ images:
 - Bake the bunny at 350°F until nicely browned, about 40 minutes.
 - Let it cool completely on a rack before slicing. Mmmm.... baked Easter bunny!
 
-## Notes
+## Source
 
-- Yield: Makes 1 bunny
-- Active time: 40 minutes
-- Total time: 3 hours
-- You can use this shaping method with the bread of your choice, but it can't be too wet—it needs to hold its shape. And you don't want something that will have a massive amount of oven spring (I. E. high moisture doughs won't work well). A slow, steady rise is preferable. And you need to make sure the gluten is well developed. You want a dough that will stretch and not tear.
+- Original: [seriouseats.com](http://www.seriouseats.com/recipes/2012/04/bunny-shaped-bread-baking-easter.html)
+- Archived: [Wayback Machine, Feb 20, 2013](https://web.archive.org/web/20130220011555/http://www.seriouseats.com/recipes/2012/04/bunny-shaped-bread-baking-easter.html)
